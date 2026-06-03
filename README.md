@@ -1,5 +1,5 @@
 ## Hi there 👋
-# I'm Abdul Haseeb 👋
+# I'm Abdul Haseeb 
 
 🎓 BS Artificial Intelligence Student  
 💻 Aspiring AI Engineer & Software Developer  
